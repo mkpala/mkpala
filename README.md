@@ -14,6 +14,7 @@ I build offline-first CI/CD security gates, Atlassian Cloud Forge compliance app
 | **CI Audit Kits (`mkpala/ci-audit-kits`)** | Open-Source MIT · 4 zero-dependency Python 3 CI/CD gates (`sql-security-audit`, `hardening-audit`, `migration-guard`, `gha-k8s-guard`) · GitHub Action (`uses: mkpala/ci-audit-kits@v1`) + `pre-commit` + SARIF 2.1.0 | [github.com/mkpala/ci-audit-kits](https://github.com/mkpala/ci-audit-kits) |
 | **Jira Permission & Workflow Drift Auditor** | Atlassian Forge (*Runs on Atlassian*, zero external egress) · ISO 27001 / SOC 2 drift monitoring & SHA-256 evidence | [github.com/mkpala/jira-drift-auditor](https://github.com/mkpala/jira-drift-auditor) *(Atlassian Marketplace review `ECOHELP-201986`)* |
 | **Jira Secret, Token & PII Exposure Scanner** | Atlassian Forge (*Runs on Atlassian*, zero external egress) · 12 secret & PII rules (Luhn, IBAN Mod-97, TCKN, Shannon entropy) & SHA-256 redacted evidence | [github.com/mkpala/jira-secret-pii-scanner](https://github.com/mkpala/jira-secret-pii-scanner) *(Atlassian Marketplace review `ECOHELP-202808`)* |
+| **Confluence Secret, Token & PII Scanner** | Atlassian Forge (*Runs on Atlassian*, zero external egress) · Confluence pages, code blocks & footer comments across 12 secret/PII rules with SHA-256 redacted evidence | [github.com/mkpala/confluence-secret-pii-scanner](https://github.com/mkpala/confluence-secret-pii-scanner) *(Atlassian Marketplace listing `4262412812`)* |
 
 ---
 
