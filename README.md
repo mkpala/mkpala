@@ -28,6 +28,19 @@ Pay-per-event APIs (`$0.03` per domain scan) ready for n8n workflows, MCP AI age
 
 ---
 
+## Practical Offline Toolkits (No Subscriptions)
+
+One-time, offline-ready Excel, automation, audit, and SQL toolkits on [Gumroad](https://kerempala.gumroad.com/):
+
+- [SME Cashflow & Invoice Aging Tracker 2027 (DE + EN Excel)](https://kerempala.gumroad.com/l/kmu-cashflow-invoice-tracker-2027) — `€29`
+- [E-Rechnung (XRechnung / ZUGFeRD) → Excel Converter (DE)](https://kerempala.gumroad.com/l/spggbd) — Free / `€49`
+- [5 Ready-to-Import n8n + AI Business Automation Blueprints](https://kerempala.gumroad.com/l/bkvbxe) — `$34`
+- [Bank CSV & Invoice XML to Excel Cleaner Toolkit](https://kerempala.gumroad.com/l/jiidfu) — `$24`
+- [WordPress & Shopify Speed Audit Kit](https://kerempala.gumroad.com/l/hbfqjf) — `$22`
+- [SQL Server Backup & Recovery Risk Report (PowerShell)](https://kerempala.gumroad.com/l/nboed) — `$19`
+
+---
+
 ## Technical Engineering Articles (DEV.to)
 
 1. [Building a Zero-Dependency Pre-Deploy Security & SQL Audit Gate in Python](https://dev.to/mehmet_kerem_pala/building-a-zero-dependency-pre-deploy-security-sql-audit-gate-in-python-5amp)
