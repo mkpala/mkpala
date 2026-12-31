@@ -10,6 +10,14 @@
 - **Backup risk:** check whether your backups and integrity checks really run, and what is missing.
 - **.NET integrations:** API calls that retry safely and do not send the same order twice.
 
+## I also take on
+
+- **Windows Server and IIS:** deployment and configuration problems.
+- **Server security checks:** Docker and OpenSSH hardening, secrets left in code or tickets.
+- **Automation:** PowerShell and Python scripts, API integrations, web data extraction, n8n workflows.
+- **Web shops and sites:** Shopify and WordPress bug fixes and speed.
+- **Atlassian apps:** Forge apps for Jira and Confluence.
+
 ## Proof you can run
 
 | Repository | What you get |
