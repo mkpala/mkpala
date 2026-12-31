@@ -41,6 +41,7 @@
 - [ci-audit-kits](https://github.com/mkpala/ci-audit-kits): audit checks for CI/CD (Python, MIT)
 - [Jira drift auditor](https://github.com/mkpala/jira-drift-auditor), [Jira](https://github.com/mkpala/jira-secret-pii-scanner) and [Confluence](https://github.com/mkpala/confluence-secret-pii-scanner) secret scanners (Atlassian Forge)
 - [Apify security auditors](https://apify.com/correctable_copse/apify-security-posture-auditor)
+- [SQL Server Backup Risk Report](https://mkpala.myshopify.com/products/sql-server-backup-risk-report-client-ready-html-for-it-providers-and-dbas) (ready-made HTML report, Shopify)
 - [Gumroad toolkits](https://kerempala.gumroad.com/)
 - [Articles on DEV.to](https://dev.to/mehmet_kerem_pala)
 
