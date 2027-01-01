@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Backup history · Sample report</title>
+<style>
+* { box-sizing:border-box }
+body { margin:0; background:#f5f3ec; color:#192f40; font:1rem/1.55 system-ui,sans-serif }
+main { width:min(100%,49rem); margin:5vh auto; padding:clamp(1rem,5vw,3rem) }
+header { display:flex; flex-wrap:wrap; justify-content:space-between; gap:.5rem; border-top:4px solid; padding-top:.8rem; font:700 .82rem/1.5 monospace; letter-spacing:.07em }
+header span { color:#00665c }
+h1 { font:normal clamp(2.25rem,7vw,4.2rem)/1.05 Georgia,serif; letter-spacing:-.04em; margin:2.2rem 0 1rem }
+p { max-width:61ch }
+dl { background:#17344a; color:white; padding:1.4rem; display:grid; grid-template-columns:1fr 1fr; gap:1em; border-radius:.5rem; margin:1.8rem 0 }
+dl div+div { padding-left:1.25em; border-left:1px solid #839baa }
+dd { margin:0; font-size:2.6rem; font-weight:600; line-height:1.25; color:#a5e5cf }
+dt { font-size:.92rem }
+h2 { margin:2rem 0 .6rem; font-size:1.1rem }
+details { border-top:1px solid #abc0bd; padding:.9rem 0 }
+summary { cursor:pointer; font-weight:650 }
+summary:focus-visible { outline:3px solid #016a61; outline-offset:4px }
+details p { margin:.65rem 0 0 }
+aside { background:#e1ebe5; border-left:4px solid #00665c; padding:1rem; margin-top:1.2rem }
+@media(max-width:26rem){dl{padding:.85rem;gap:.5rem}dl div+div{padding-left:.6rem}dt{min-height:3.1em}}
+@media print {main{margin:0;padding:0}dl,dd{color:#192f40;background:white}summary{list-style:none}}
+</style>
+<main>
+<header>SQL SERVER / BACKUP HISTORY <span>FICTIONAL DATA</span></header>
+<h1>Six databases, twelve findings</h1>
+<p>A database can have several findings. The counts below describe issues in the sample history, so adding them up won’t tell you how many databases are affected.</p>
+<dl>
+  <div><dt>Databases reviewed</dt><dd>6</dd></div>
+  <div><dt>Findings recorded</dt><dd>12</dd></div>
+</dl>
+<h2>Findings by priority</h2>
+<details open>
+  <summary>High · 5 findings</summary>
+  <p>Four databases have no full backup in the sample window. A fifth has a full backup older than its target interval.</p>
+</details>
+<details>
+  <summary>Medium · 6 findings</summary>
+  <p>Each of the six databases has a gap in the expected schedule. These findings overlap with the high-priority group.</p>
+</details>
+<details>
+  <summary>Low · 1 finding</summary>
+  <p>One job has no owner listed in the sample inventory.</p>
+</details>
+<aside><strong>What this example covers</strong><br>All figures are illustrative. This page reads no live data. Backup history alone cannot establish whether a restore will succeed.</aside>
+</main>
+</html>

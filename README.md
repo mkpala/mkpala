@@ -43,6 +43,7 @@
 - [Apify security auditors](https://apify.com/correctable_copse/apify-security-posture-auditor)
 - [SQL Server Backup Risk Report](https://mkpala.myshopify.com/products/sql-server-backup-risk-report-client-ready-html-for-it-providers-and-dbas) (ready-made HTML report, Shopify)
 - Chrome extensions (Turkish UI): [Etsy Seller Assistant](https://chromewebstore.google.com/detail/hmkchjjofdcpofejhbjmdiaadopgjaih) and [Tender and Quote Comparison](https://chromewebstore.google.com/detail/kkchlnebjkgaagahlpfanfedgcfkbomi)
+- [HTML report example](examples/README.md) — group findings with native HTML. Related paid design: [Vaultline landing page template](https://kerempala.gumroad.com/l/auikx?utm_source=github&utm_medium=referral&utm_campaign=design_trial&utm_content=auikx).
 - [Gumroad toolkits](https://kerempala.gumroad.com/)
 - [Articles on DEV.to](https://dev.to/mehmet_kerem_pala)
 
